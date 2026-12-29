@@ -1,5 +1,10 @@
 # Routine Maintenance & Health Check Log
 
+## 2026-12-29 — Daily Automated Health Check: OK
+- **Metadata / Target:** v1.4.3 | QGIS 3.22-4.99 | supportsQt6=True
+- **Checks:** Python syntax compileall (14 files) PASS | Qt5/Qt6 `qgis.PyQt` compliance PASS
+- **Status:** Routine automated check passed with no issues. Active maintenance continues.
+
 ## 2026-12-28 — Daily Automated Health Check: OK
 - **Metadata / Target:** v1.4.3 | QGIS 3.22-4.99 | supportsQt6=True
 - **Checks:** Python syntax compileall (14 files) PASS | Qt5/Qt6 `qgis.PyQt` compliance PASS
@@ -144,10 +149,4 @@
 ## 2026-11-21 — v1.4.1 QGIS Plugin Hub Security Scan Fix: OK
 - **Repository / Component:** `street_view_pip` (v1.4.1)
 - **Fix Applied:** Renamed `lbl_api_key` / `ph_api_key` dictionary keys in `i18n.py` (and `settings_dialog.py`) to `lbl_maps_js_param` / `ph_maps_js_param` and replaced `"AIza..."` example text so `detect-secrets` `KeywordDetector` triggers zero `"Potential Secret Keyword detected"` alerts on `plugins.qgis.org`.
-
-## 2026-11-21 — v1.4.0 Release Verification & Fresh-Profile Hardening: OK
-- **Repository / Component:** `street_view_pip` (v1.4.0)
-- **Environment:** QGIS `3.44.14-Solothurn` LTR | Qt `5.15.13` | Python `3.12.14` | CRS `EPSG:5253`
-- **Public Metadata URLs:** `homepage`, `repository`, and `tracker` mapped to public `https://github.com/baranadsuna/street_view_pip` (HTTP 200).
-- **Fixes Applied:** Preserved WebView2 native User-Agent / Client-Hints (fixing fresh-profile black-screen & 2D fallback), configured dark slate `ICoreWebView2Controller2` background (`#0f172a`), added `18m` metric EPSG:5253 road-centerline point snapping (`snap_to_nearest_road_detail`), and passed `flake8`, `bandit`, Qt5/Qt6 scanner, and PyQGIS E2E checks.
 
